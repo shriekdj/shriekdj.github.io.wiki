@@ -1,0 +1,1 @@
+&copy; All Rights Reserved Shrikant Dhayje (@shriekdj On GitHub)
